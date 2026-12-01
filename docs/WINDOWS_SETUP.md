@@ -41,7 +41,7 @@ Stellariumのインストールが完了したら、次の手順に進みます�
 
 次のGitHub Releasesページを開きます。
 
-https://github.com/hotaka-0206/stellarium_neo/releases/latest
+https://github.com/Astelock-app/stellarium_neo/releases/latest
 
 「Assets」から、Windows用インストーラをダウンロードしてください。
 

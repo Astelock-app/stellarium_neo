@@ -1,7 +1,7 @@
 # Astelock
 
 
-**公式サイト：https://hotaka-0206.github.io/stellarium_neo/**
+**公式サイト：https://astelock-app.github.io/stellarium_neo/**
 
 Astelockの機能紹介、Windows版ダウンロード、インストール手順は公式サイトから確認できます。
 
@@ -12,7 +12,7 @@ Astelockの機能紹介、Windows版ダウンロード、インストール手�
 
 ## ダウンロード・インストール
 
-**[Astelock Windows版をダウンロード](https://github.com/hotaka-0206/stellarium_neo/releases/latest)**
+**[Astelock Windows版をダウンロード](https://github.com/Astelock-app/stellarium_neo/releases/latest)**
 
 GitHub Releasesの「Assets」から、次のインストーラをダウンロードしてください。
 
