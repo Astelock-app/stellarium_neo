@@ -1,7 +1,7 @@
 Stellarium NEO Flutter GUI design implementation
 
 Based on the current public main branch of:
-https://github.com/hotaka-0206/stellarium_neo
+https://github.com/Astelock-app/stellarium_neo
 
 Replace these files in stellarium_neo_gui/lib/:
 - main.dart

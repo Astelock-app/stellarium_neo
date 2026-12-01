@@ -4,7 +4,7 @@
 
 - 対象ソフトウェア：Astelock
 - 提供者：Astelock開発者（GitHub：hotaka-0206）
-- 公式配布元：https://github.com/hotaka-0206/stellarium_neo/releases
+- 公式配布元：https://github.com/Astelock-app/stellarium_neo/releases
 
 第1条（適用）
 
@@ -89,4 +89,4 @@
 3. 本ソフトウェアの再配布等に関する許可の相談やその他の連絡は、公式GitHubリポジトリに掲載された連絡手段をご確認ください。ただし、提供者はすべての問い合わせへの回答を保証するものではありません。
 4. 個人情報や位置情報等の機密性の高い情報を、GitHubの公開Issue等に投稿しないでください。
 
-公式リポジトリ：https://github.com/hotaka-0206/stellarium_neo
+公式リポジトリ：https://github.com/Astelock-app/stellarium_neo

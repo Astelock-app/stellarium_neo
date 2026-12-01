@@ -14,7 +14,7 @@ SBDB_API_URL = "https://ssd-api.jpl.nasa.gov/sbdb.api"
 JPL_HEADERS = {
     "User-Agent": (
         "Astelock/0.2.0 "
-        "(contact: https://github.com/hotaka-0206/stellarium_neo)"
+        "(contact: https://github.com/Astelock-app/stellarium_neo)"
     )
 }
 

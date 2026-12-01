@@ -108,7 +108,7 @@ https://www.opentopodata.org/
 本ソフトウェアの仕様、外部通信先、情報の取扱い等が変わった場合、本ポリシーを変更することがあります。法令上必要な周知等については、適用法令に従います。
 
 公式リポジトリ：
-https://github.com/hotaka-0206/stellarium_neo
+https://github.com/Astelock-app/stellarium_neo
 
 問い合わせに際して、個人情報、詳細な位置情報その他の機密情報をGitHubの公開Issueに投稿しないでください。
 
