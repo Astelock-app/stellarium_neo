@@ -3,4 +3,13 @@
   <url>
     <loc>https://astelock-app.github.io/stellarium_neo/</loc>
   </url>
+  <url>
+    <loc>https://astelock-app.github.io/stellarium_neo/background/</loc>
+  </url>
+  <url>
+    <loc>https://astelock-app.github.io/stellarium_neo/technology/</loc>
+  </url>
+  <url>
+    <loc>https://astelock-app.github.io/stellarium_neo/guide/</loc>
+  </url>
 </urlset>

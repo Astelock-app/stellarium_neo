@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stellariumの地球接近天体・小惑星の表示精度とJPL Horizons | Astelock</title>
+  <meta name="description" content="Stellarium標準の軌道要素、JPL Horizonsの軌道要素、赤経・赤緯を用いた地球接近天体（NEO、地球近傍天体）の表示方式と精度評価の方法を紹介します。">
+  <meta name="theme-color" content="#071321">
+  <link rel="canonical" href="https://astelock-app.github.io/stellarium_neo/technology/">
+  <link rel="icon" type="image/png" href="../images/icon1.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Astelock">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Stellariumの地球接近天体・小惑星の表示精度とJPL Horizons | Astelock">
+  <meta property="og:description" content="Stellarium標準の軌道要素、JPL Horizonsの軌道要素、赤経・赤緯を用いた地球接近天体（NEO、地球近傍天体）の表示方式と精度評価の方法を紹介します。">
+  <meta property="og:url" content="https://astelock-app.github.io/stellarium_neo/technology/">
+  <meta property="og:image" content="https://astelock-app.github.io/stellarium_neo/images/apophis_comparison.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://astelock-app.github.io/stellarium_neo/#website",
+      "url": "https://astelock-app.github.io/stellarium_neo/",
+      "name": "Astelock",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://astelock-app.github.io/stellarium_neo/technology/#page",
+      "url": "https://astelock-app.github.io/stellarium_neo/technology/",
+      "name": "Stellariumの地球接近天体・小惑星の表示精度とJPL Horizons | Astelock",
+      "description": "Stellarium標準の軌道要素、JPL Horizonsの軌道要素、赤経・赤緯を用いた地球接近天体（NEO、地球近傍天体）の表示方式と精度評価の方法を紹介します。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://astelock-app.github.io/stellarium_neo/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://astelock-app.github.io/stellarium_neo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "精度・技術",
+          "item": "https://astelock-app.github.io/stellarium_neo/technology/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body id="top">
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="../"><img src="../images/icon1.png" alt="" class="site-icon">Astelock</a>
+      <nav aria-label="メインナビゲーション">
+        <a href="../">ホーム</a>
+        <a href="../background/">研究背景・目的</a>
+        <a href="../technology/" aria-current="page">精度・技術</a>
+        <a href="../guide/">利用ガイド・サポート</a>
+        <a href="../#download">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+  <main><section><div class="container detail-content">
+  <p class="breadcrumb"><a href="../">ホーム</a> / 精度・技術</p>
+  <div class="eyebrow">Accuracy & Technology</div>
+  <h1>地球接近天体の表示精度と技術</h1>
+
+  <p class="detail-intro">Astelockでは、JPL Horizonsの軌道要素と赤経・赤緯を利用してStellarium上の地球接近天体（NEO、地球近傍天体）の表示精度を向上させることを目指しています。</p>
+  <h2>地球接近天体の3種類の表示方式</h2>
+  <div class="table-wrap"><table><thead><tr><th scope="col">方式</th><th scope="col">位置の計算・表示</th></tr></thead><tbody>
+  <tr><th scope="row">Stellarium標準</th><td>Stellariumに登録された標準の軌道要素から位置を計算します。</td></tr>
+  <tr><th scope="row">JPL軌道要素による表示</th><td>指定した日時の軌道要素を取得して登録し、Stellariumで位置を計算します。</td></tr>
+  <tr><th scope="row">JPL赤経・赤緯による高精度表示</th><td>観測条件に応じたJPL Horizonsの赤経（RA）・赤緯（Dec）を取得し、Stellarium上にマーカーとして表示・追尾します。</td></tr>
+  </tbody></table></div>
+  <h2>アポフィスの表示位置の比較</h2>
+  <figure><a href="../images/apophis_comparison.png"><img src="../images/apophis_comparison.png" alt="アポフィスのStellarium標準軌道要素とJPL軌道要素による表示位置の比較"></a><figcaption>Stellarium標準の軌道要素とJPL Horizonsの軌道要素を使用した表示位置の比較。赤経・赤緯の直接表示との比較ではありません。</figcaption></figure>
+  <p>この研究では、同じ観測条件における天体の位置を比較し、天球上の角距離を用いて位置の差を評価します。表示方式や対象天体、日時、観測地点によって差は変化するため、特定の比較画像だけで全条件の精度を保証することはできません。</p>
+  <h2>高精度表示・追尾の仕組み</h2>
+  <p>JPL Horizonsから一定時間範囲の赤経・赤緯を取得し、Stellariumの時刻に応じてマーカー位置を更新します。赤経・赤緯の取得間隔は最短0.5秒、取得範囲は最大12時間です。データの取得間隔と画面の表示更新間隔は必ずしも一致しません。</p>
+  <h2>システム構成</h2>
+  <p>FlutterのGUIからPython/FastAPIのローカルAPIを呼び出し、JPL Horizonsなどの外部サービスとStellarium Remote Control APIを利用します。配布版の利用にPythonやFlutterの開発環境は不要です。</p>
+  <p>詳細なプログラム構成は<a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/ARCHITECTURE.md">開発者向けシステム構成資料</a>をご覧ください。</p>
+  <h2>精度と利用上の注意</h2>
+  <p>高精度表示はJPL Horizonsの計算結果を活用する方式です。実際の観測値との完全な一致や特定の精度を保証するものではありません。重要な観測では最新の天体暦や観測条件を別途確認してください。</p>
+  <p>参考：<a href="https://ssd.jpl.nasa.gov/horizons/manual.html">JPL Horizons公式マニュアル</a></p>
+  <div class="buttons"><a class="btn btn-outline" href="../background/">研究背景・目的</a><a class="btn btn-primary" href="../#download">ダウンロード</a></div>
+
+  </div></section></main>
+  <footer>
+    <div class="container">
+      <div class="logo">Astelock</div>
+
+      <div class="footer-links">
+        <a href="https://github.com/Astelock-app/stellarium_neo">
+          GitHub
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/TERMS_OF_USE.md">
+          利用規約
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/PRIVACY_POLICY.md">
+          プライバシーポリシー
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/THIRD_PARTY_NOTICES.md">
+          第三者ソフトウェア・サービスに関する通知
+        </a>
+      </div>
+
+      <p class="footer-note">
+        Astelockは卒業研究の成果物として公開されている
+        独立したアプリケーションです。
+        NASA/JPLおよびStellariumの公式製品ではありません。
+        天体位置の正確性やソフトウェアの動作を保証するものではありません。
+        ご利用前に利用規約をご確認ください。
+      </p>
+
+      <p>© Astelock Project</p>
+    </div>
+  </footer>
+</body>
+</html>

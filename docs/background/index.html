@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地球接近天体・小惑星の高精度表示を目指して | Astelock</title>
+  <meta name="description" content="2029年の小惑星アポフィスの地球接近、地球接近天体（NEO、地球近傍天体）の観測、PC用プラネタリウムソフトStellariumの位置計算の課題とAstelockの開発目的を紹介します。">
+  <meta name="theme-color" content="#071321">
+  <link rel="canonical" href="https://astelock-app.github.io/stellarium_neo/background/">
+  <link rel="icon" type="image/png" href="../images/icon1.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Astelock">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="地球接近天体・小惑星の高精度表示を目指して | Astelock">
+  <meta property="og:description" content="2029年の小惑星アポフィスの地球接近、地球接近天体（NEO、地球近傍天体）の観測、PC用プラネタリウムソフトStellariumの位置計算の課題とAstelockの開発目的を紹介します。">
+  <meta property="og:url" content="https://astelock-app.github.io/stellarium_neo/background/">
+  <meta property="og:image" content="https://astelock-app.github.io/stellarium_neo/images/apophis_comparison.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://astelock-app.github.io/stellarium_neo/#website",
+      "url": "https://astelock-app.github.io/stellarium_neo/",
+      "name": "Astelock",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://astelock-app.github.io/stellarium_neo/background/#page",
+      "url": "https://astelock-app.github.io/stellarium_neo/background/",
+      "name": "地球接近天体・小惑星の高精度表示を目指して | Astelock",
+      "description": "2029年の小惑星アポフィスの地球接近、地球接近天体（NEO、地球近傍天体）の観測、PC用プラネタリウムソフトStellariumの位置計算の課題とAstelockの開発目的を紹介します。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://astelock-app.github.io/stellarium_neo/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://astelock-app.github.io/stellarium_neo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "研究背景・目的",
+          "item": "https://astelock-app.github.io/stellarium_neo/background/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body id="top">
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="../"><img src="../images/icon1.png" alt="" class="site-icon">Astelock</a>
+      <nav aria-label="メインナビゲーション">
+        <a href="../">ホーム</a>
+        <a href="../background/" aria-current="page">研究背景・目的</a>
+        <a href="../technology/">精度・技術</a>
+        <a href="../guide/">利用ガイド・サポート</a>
+        <a href="../#download">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+  <main><section><div class="container detail-content">
+  <p class="breadcrumb"><a href="../">ホーム</a> / 研究背景・目的</p>
+  <div class="eyebrow">Research Background</div>
+  <h1>研究背景と開発目的</h1>
+
+  <p class="detail-intro">地球接近天体（NEO、地球近傍天体）を中心とした小惑星の位置を、PC上のプラネタリウムソフトでより正確に表示するために、Astelockを開発しました。</p>
+  <h2>2029年の小惑星アポフィスの地球接近</h2>
+  <p>小惑星99942 Apophis（アポフィス）は、2029年4月13日（UTC）に地球へ非常に接近することが予測されています。NASAによれば、この接近で地球に衝突することはありません。小惑星の観測や軌道予測に関心を持つ機会となります。</p>
+  <p>地球に接近する小惑星の見かけの位置や移動を事前に確認することは、天体観測の計画や天文教育に役立ちます。</p>
+  <h2>PC上での小惑星観測と天文シミュレーション</h2>
+  <p>無料のプラネタリウムソフトStellariumでは、観測日時と観測地点に応じた星空を再現できます。恒星や惑星だけでなく、軌道要素を登録した小惑星の位置も表示できます。実際の観測に先立って、天体が空のどの方向に見えるかを確認する用途があります。</p>
+  <h2>地球接近天体の位置計算における課題</h2>
+  <p>地球接近天体などの小惑星の位置を軌道要素から計算する場合、軌道要素が表す基準時刻（元期）や、地球などの天体による重力摂動の影響が表示精度に関係します。特に地球に近づく天体では、位置の計算方法や観測条件の違いによって、空の上での見かけの位置に大きな差が生じることがあります。</p>
+  <h2>JPL Horizonsのデータを利用する理由</h2>
+  <p>NASAのジェット推進研究所（JPL）が提供するHorizonsは、太陽系天体の軌道要素や観測地点・日時に応じた天体暦を提供するシステムです。AstelockはこのデータをStellariumと連携させ、地球接近天体の位置をより正確に表示する手段を提供します。</p>
+  <h2>研究目的</h2>
+  <p>本研究では、Stellarium標準の軌道要素、JPL Horizonsから取得した軌道要素、JPL Horizonsが計算した赤経・赤緯に基づく位置を比較し、表示位置の差を定量的に評価します。専門的なプログラム操作を必要とせず、無料で高精度な位置データを利用できる環境の実現を目指しています。</p>
+  <h2>参考資料</h2>
+  <ul><li><a href="https://science.nasa.gov/solar-system/asteroids/apophis/">NASA：Apophis</a></li><li><a href="https://ssd.jpl.nasa.gov/horizons/manual.html">JPL Horizons：公式マニュアル</a></li><li><a href="https://stellarium.org/">Stellarium公式サイト</a></li></ul>
+  <div class="buttons"><a class="btn btn-outline" href="../technology/">精度・技術を見る</a><a class="btn btn-primary" href="../#download">ダウンロード</a></div>
+
+  </div></section></main>
+  <footer>
+    <div class="container">
+      <div class="logo">Astelock</div>
+
+      <div class="footer-links">
+        <a href="https://github.com/Astelock-app/stellarium_neo">
+          GitHub
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/TERMS_OF_USE.md">
+          利用規約
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/PRIVACY_POLICY.md">
+          プライバシーポリシー
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/THIRD_PARTY_NOTICES.md">
+          第三者ソフトウェア・サービスに関する通知
+        </a>
+      </div>
+
+      <p class="footer-note">
+        Astelockは卒業研究の成果物として公開されている
+        独立したアプリケーションです。
+        NASA/JPLおよびStellariumの公式製品ではありません。
+        天体位置の正確性やソフトウェアの動作を保証するものではありません。
+        ご利用前に利用規約をご確認ください。
+      </p>
+
+      <p>© Astelock Project</p>
+    </div>
+  </footer>
+</body>
+</html>
