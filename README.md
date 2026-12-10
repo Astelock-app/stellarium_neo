@@ -240,7 +240,7 @@ stellarium_neo/
 ## ソースコード
 
 - [mainブランチ](https://github.com/Astelock-app/stellarium_neo/tree/main)
-- [macOS版 v0.2.0のソースコード](https://github.com/Astelock-app/stellarium_neo/tree/c06d33c3c0dee3f6102d2e6c4651067ff0b2fb2e)
+- [macOS版 v0.2.0のソースコード](https://github.com/Astelock-app/stellarium_neo/tree/b5af16dad5025b394cf53585de9960f74ef4cba3)
 
 ## 開発状況
 
@@ -266,3 +266,15 @@ Windows版およびmacOS版のアプリケーションを開発し、v0.2.0と�
 - [第三者ソフトウェア・サービスに関する通知](docs/THIRD_PARTY_NOTICES.md)
 
 AstelockはNASA/JPLおよびStellariumの公式製品ではありません。
+
+
+## 開発者向け資料
+
+開発環境の構築、プログラムの変更、配布版の作成および保守・管理については、以下の資料を参照してください。
+
+| 資料 | 内容 |
+| --- | --- |
+| [システム構成](docs/ARCHITECTURE.md) | プログラム構成、各ファイルの役割、処理の流れ |
+| [開発環境構築手順](docs/DEVELOPMENT_SETUP.md) | 開発環境の準備、アプリケーションの起動、テスト |
+| [ビルド・配布手順](docs/BUILD_AND_RELEASE.md) | 実行ファイル化、インストーラ作成、GitHub Releasesへの公開 |
+| [保守・管理・引き継ぎ](docs/MAINTENANCE.md) | 管理権限、公式サイト、既知の問題、引き継ぎ事項 |
