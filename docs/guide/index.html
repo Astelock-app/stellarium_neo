@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astelockの使い方・Stellarium接続エラーの対処 | Astelock</title>
+  <meta name="description" content="Windows・macOS版の動作環境、インストール、使い方、Stellariumの起動失敗やRemote Control API接続エラー、現在地取得の対処方法。">
+  <meta name="theme-color" content="#071321">
+  <link rel="canonical" href="https://astelock-app.github.io/stellarium_neo/guide/">
+  <link rel="icon" type="image/png" href="../images/icon1.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Astelock">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Astelockの使い方・Stellarium接続エラーの対処 | Astelock">
+  <meta property="og:description" content="Windows・macOS版の動作環境、インストール、使い方、Stellariumの起動失敗やRemote Control API接続エラー、現在地取得の対処方法。">
+  <meta property="og:url" content="https://astelock-app.github.io/stellarium_neo/guide/">
+  <meta property="og:image" content="https://astelock-app.github.io/stellarium_neo/images/apophis_comparison.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://astelock-app.github.io/stellarium_neo/#website",
+      "url": "https://astelock-app.github.io/stellarium_neo/",
+      "name": "Astelock",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://astelock-app.github.io/stellarium_neo/guide/#page",
+      "url": "https://astelock-app.github.io/stellarium_neo/guide/",
+      "name": "Astelockの使い方・Stellarium接続エラーの対処 | Astelock",
+      "description": "Windows・macOS版の動作環境、インストール、使い方、Stellariumの起動失敗やRemote Control API接続エラー、現在地取得の対処方法。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://astelock-app.github.io/stellarium_neo/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://astelock-app.github.io/stellarium_neo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "利用ガイド・サポート",
+          "item": "https://astelock-app.github.io/stellarium_neo/guide/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body id="top">
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="../"><img src="../images/icon1.png" alt="" class="site-icon">Astelock</a>
+      <nav aria-label="メインナビゲーション">
+        <a href="../">ホーム</a>
+        <a href="../background/">研究背景・目的</a>
+        <a href="../technology/">精度・技術</a>
+        <a href="../guide/" aria-current="page">利用ガイド・サポート</a>
+        <a href="../#download">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+  <main><section><div class="container detail-content">
+  <p class="breadcrumb"><a href="../">ホーム</a> / 利用ガイド・サポート</p>
+  <div class="eyebrow">User Guide & Support</div>
+  <h1>利用ガイド・サポート</h1>
+
+  <p class="detail-intro">Astelockの導入、基本操作、既知の制限事項とエラー発生時の対処方法をまとめています。</p>
+  <p><a href="#requirements">動作環境</a> ｜ <a href="#install">インストール</a> ｜ <a href="#usage">基本操作</a> ｜ <a href="#limitations">制限事項</a> ｜ <a href="#troubleshooting">トラブルシューティング</a></p>
+  <h2 id="requirements">動作環境</h2>
+  <ul><li>Windows 10 / 11（64bit）、macOS（Intel Mac・Apple Silicon搭載Macで動作確認済み。Intel MacではmacOS Sonoma 14.8.9で確認）。macOSの配布ファイルはIntel Mac向けビルドです。</li><li>Stellarium本体のインストールが必要です。最新版の使用を推奨します。</li><li>インターネット接続が必要です。Python・Flutterの開発環境は不要です。</li></ul>
+  <p><a href="https://stellarium.org/">Stellarium公式サイト</a> ｜ <a href="../#download">Astelockのダウンロード</a></p>
+  <h2 id="install">インストール方法</h2>
+  <h3 id="windows">Windows版</h3>
+  <ol><li>Stellariumをインストールします。</li><li>ホームからWindows版のEXEインストーラを取得します。</li><li>管理者権限でセットアップを実行し、画面の案内に従います。</li></ol>
+  <p>SmartScreenなどの警告が表示される場合があります。入手元と警告内容を確認し、信頼できると判断できる場合のみ実行してください。脅威が検出された場合は実行しないでください。</p>
+  <p><a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/WINDOWS_SETUP.md">Windows版の詳しいインストール・使用手順</a></p>
+    <h3 id="download-warning">ダウンロード時に警告が表示される場合</h3>
+
+  <p>
+    ダウンロード時にセキュリティ警告が表示される場合があります。
+    配布元と警告の内容を確認し、信頼できると判断した場合は、
+    以下の手順をお試しください。
+  </p>
+
+  <figure class="download-guide-image">
+    <a href="../images/download-warning-guide.png"
+       target="_blank" rel="noopener">
+      <img
+        src="../images/download-warning-guide.png"
+        alt="ダウンロード時に警告が表示された場合の保存・保持操作の手順"
+        loading="lazy">
+    </a>
+    <figcaption>
+      ダウンロード時の操作例（クリックで拡大）
+    </figcaption>
+  </figure>
+
+  <p>
+    ご利用の環境によって画面や操作方法が異なる場合があります。
+    セキュリティソフトによって脅威が検出された場合は、
+    ファイルを実行しないでください。
+  </p>
+  <h3 id="macos">macOS版</h3>
+  <ol><li>Stellariumをインストールします。</li><li>ホームからIntel Mac向けのDMGを取得します。</li><li>DMGを開き、Astelockをアプリケーションフォルダへ移動します。</li></ol>
+  <p>Appleの公証を受けていないため警告が表示されることがあります。提供元と警告内容を確認してください。Remote Controlへの外部アクセス遮断は自動設定されないため、信頼できるネットワークで利用してください。</p>
+  <h2 id="usage">基本的な使い方</h2>
+  <ol><li>Stellariumを一度終了し、Astelockを起動します。</li><li>小惑星番号（例：99942）、天体名（例：Apophis）、仮符号などを入力して検索します。</li><li>表示方式と、必要な観測地点・日時などの条件を指定します。</li><li>表示操作を実行し、Stellarium上で天体またはマーカーを確認します。</li></ol>
+  <p>観測地点は地図または緯度・経度・標高で指定できます。表示方式の違いは<a href="../technology/">精度・技術</a>をご覧ください。Stellariumの連携設定は必要に応じてAstelockが変更します。</p>
+  <h2 id="limitations">既知の制限事項</h2>
+  <ul><li>macOS版の現在地の自動取得は動作保証の対象外です。地図または数値入力を利用してください。</li><li>JPLのデータ取得間隔とStellarium上の表示更新間隔は異なる場合があります。</li><li>Windows・macOSのセキュリティ警告が表示される場合があります。</li></ul>
+  <h2 id="troubleshooting">トラブルシューティング</h2>
+  <details id="stellarium-start"><summary>Stellariumが起動しない・読み込み画面で終了する</summary><p>Astelockを終了し、Stellarium単体で起動できるか確認してください。起動できない場合は、最新版への更新をお試しください。必要な設定・登録天体をバックアップしたうえで再インストールも検討してください。</p><p>macOSではStellariumの再インストールにより復旧した事例がありますが、原因やすべての環境での有効性は確認されていません。</p></details>
+  <details id="remote-control"><summary>Remote Control APIに接続できない</summary><ol><li>Stellariumが単体で正常に起動するか確認します。</li><li>両方のアプリを終了し、Astelockから表示操作を再実行します。</li><li>改善しない場合、StellariumのRemote Controlプラグインが有効で、ポートが8090か確認します。</li><li>古いStellariumの場合は最新版への更新を検討します。</li></ol><p>Stellarium本体の起動失敗でも接続エラーが発生します。外部へのポート開放やファイアウォールの無効化は必要ありません。</p></details>
+  <details id="location"><summary>現在地を取得できない</summary><p>macOSでは自動取得が動作保証の対象外です。地図または緯度・経度・標高の入力で代替してください。Windowsでは位置情報サービスとアプリの位置情報アクセス設定も確認してください。</p></details>
+  <details id="backend"><summary>Astelockのバックエンドに接続できない</summary><p>Astelockを終了して再起動してください。改善しない場合は正しいOS向けの配布版をインストールしているか確認してください。</p></details>
+  <details id="jpl"><summary>天体情報を取得できない・検索できない</summary><p>インターネット接続と入力した天体名・番号を確認してください。外部サービスの障害や利用制限の可能性もあります。</p></details>
+  <details id="warning"><summary>インストール・起動時にセキュリティ警告が出る</summary><p>上記の<a href="#install">インストール手順</a>をご確認ください。セキュリティ機能の一律無効化は推奨しません。</p></details>
+  <h2>解決しない場合</h2>
+  <p>OS、AstelockとStellariumのバージョン、エラーメッセージ、再現手順を添えて<a href="https://github.com/Astelock-app/stellarium_neo/issues">GitHub Issues</a>で報告できます。個人情報や正確な観測地点を含むログは公開前に確認してください。継続的なサポートを保証するものではありません。</p>
+  <div class="buttons"><a class="btn btn-primary" href="../#download">ダウンロード</a></div>
+
+  </div></section></main>
+  <footer>
+    <div class="container">
+      <div class="logo">Astelock</div>
+
+      <div class="footer-links">
+        <a href="https://github.com/Astelock-app/stellarium_neo">
+          GitHub
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/TERMS_OF_USE.md">
+          利用規約
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/PRIVACY_POLICY.md">
+          プライバシーポリシー
+        </a>
+
+        <a href="https://github.com/Astelock-app/stellarium_neo/blob/main/docs/THIRD_PARTY_NOTICES.md">
+          第三者ソフトウェア・サービスに関する通知
+        </a>
+      </div>
+
+      <p class="footer-note">
+        Astelockは卒業研究の成果物として公開されている
+        独立したアプリケーションです。
+        NASA/JPLおよびStellariumの公式製品ではありません。
+        天体位置の正確性やソフトウェアの動作を保証するものではありません。
+        ご利用前に利用規約をご確認ください。
+      </p>
+
+      <p>© Astelock Project</p>
+    </div>
+  </footer>
+</body>
+</html>

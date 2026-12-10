@@ -1,12 +1,16 @@
 # Astelock
 
-Astelockは、NASAのジェット推進研究所（JPL）が提供するHorizonsのデータを利用し、地球接近天体の位置をStellariumに表示するアプリケーションです。
+Astelockは、NASAのジェット推進研究所（JPL）が提供するHorizonsのデータを利用し、地球接近天体（NEO、地球近傍天体）を中心とした小惑星の位置をStellariumに高精度に表示するアプリケーションです。
 
 地球接近天体の表示精度の向上を目的とした卒業研究の一環として開発しています。
 
 Windows版とmacOS版を無料で公開しています。
 
 **公式サイト：https://astelock-app.github.io/stellarium_neo/**
+
+- [研究背景・目的](https://astelock-app.github.io/stellarium_neo/background/)
+- [精度・技術](https://astelock-app.github.io/stellarium_neo/technology/)
+- [利用ガイド・トラブルシューティング](https://astelock-app.github.io/stellarium_neo/guide/)
 
 ![アポフィスの表示位置の比較](docs/images/apophis_comparison.png)
 
@@ -17,13 +21,13 @@ Stellarium標準の軌道要素とJPL Horizonsから取得した軌道要素を�
 | 対応OS | ダウンロード |
 | --- | --- |
 | Windows 10 / 11（64bit） | [Windows版（.exe）](https://github.com/Astelock-app/stellarium_neo/releases/download/v0.2.0/Astelock-Setup-v0.2.0.exe) |
-| macOS（Intel Mac） | [macOS版（.dmg）](https://github.com/Astelock-app/stellarium_neo/releases/download/v0.2.0/Astelock-Setup-v0.2.0-macOS-Intel.dmg) |
+| macOS（Intel Mac・Apple Silicon搭載Macで動作確認済み） | [macOS版（.dmg）](https://github.com/Astelock-app/stellarium_neo/releases/download/v0.2.0/Astelock-Setup-v0.2.0-macOS-Intel.dmg) |
 
 [リリース情報](https://github.com/Astelock-app/stellarium_neo/releases/latest)
 
 ### 共通の利用環境
 
-- Stellarium本体のインストールが必要です。
+- Stellarium本体のインストールが必要です。最新版の使用を推奨します。
 - JPL Horizonsなどの利用にはインターネット接続が必要です。
 - PythonやFlutterの開発環境は不要です。
 
@@ -46,7 +50,7 @@ Stellarium標準の軌道要素とJPL Horizonsから取得した軌道要素を�
 3. Astelockを「アプリケーション」フォルダへ移動します。
 4. Astelockを起動します。
 
-Intel Mac（macOS Sonoma 14.8.9）で動作確認を行っています。Apple Silicon搭載Macでの動作は未確認です。
+Intel Mac（macOS Sonoma 14.8.9）およびApple Silicon搭載Macで動作確認を行っています。配布ファイルはIntel Mac向けビルドです。
 
 Appleによる公証を行っていないため、初回起動時にセキュリティ警告が表示される場合があります。
 
@@ -249,7 +253,6 @@ Windows版およびmacOS版のアプリケーションを開発し、v0.2.0と�
 ### 既知の問題・未検証事項
 
 - macOS版の現在地自動取得
-- Apple Silicon搭載Macでの動作
 - WindowsおよびmacOSでのセキュリティ警告
 - 赤経・赤緯の取得間隔とStellarium上の表示更新間隔の違い
 
